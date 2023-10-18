@@ -42,3 +42,16 @@ When this window pops up, click on what language you want vocaloid to recognize 
 
 There’s only these three, but if you are creative enough, you can make any language you’d like, like Russian or Polish. You just need to edit the dictionary file you load in and its phonemes. 
 
+Create an articulations folder and a stationary folder (you'll need these because you have two different kinds of files)
+
+![image](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/049dadf3-bcb3-4c88-9dde-097ea1c16350)
+
+The articulations folder should have this:
+
+.trans (the ones you made with Auto-trans)
+
+.seg (the ones you get from lab2seg)
+
+.wav (your wav files you get from the genon2db work fine)
+
+I'll finish this later
