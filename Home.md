@@ -54,4 +54,20 @@ The articulations folder should have this:
 
 .wav (your wav files you get from the genon2db work fine)
 
+it should look like this:
+
+![image](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/75566e40-5129-4f28-a3e8-57491dbe91e3)
+
+The stationary folder should have this:
+
+.trans (the ones you get from converting with the trans-convert)
+
+I would say .seg you get from lab2seg but for stationary you're gonna have to segment those yourself sorry
+
+.wav (your wav files you get from the genon2db work fine)
+
+it should look like this (the same image from articulation folder just ignore the .seg files lol):
+
+![image](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/75566e40-5129-4f28-a3e8-57491dbe91e3)
+
 I'll finish this later
