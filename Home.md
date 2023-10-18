@@ -1,5 +1,44 @@
-Welcome to the Canned-Bread’s VOCALOIDDBTOOL Swiss Army Knife wiki!
+# Welcome to the Canned-Bread’s VOCALOIDDBTOOL Swiss Army Knife wiki!
 
 Here you’ll see how to use this program and how to make a HOMEBREW Vocaloid DB!
 
-This home page will be updated with the steps needed to make a Vocaloid DB now that everyone has the kit lol
+## Step one, make an utau voicebank!
+
+You can probably find a good place googling it, but if you just wanna make a port you can skip this since you already have one
+
+## Step two, .trans generation!
+
+See [here](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/wiki/.trans-creation) for more details
+
+## Step three, .seg generation!
+
+See [here](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/wiki/.seg-creation) for more details
+
+## Step four, making the voicebank folder!
+
+Open the devkit (you'll have to find it yourself or have someone give it to you, sorry)
+
+Click on ![Screenshot 2023-10-09 131942](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/bc169742-c9b0-4648-a16e-5e0d98f43e02)
+
+
+Click ![Screenshot 2023-10-09 132019](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/429f54b3-f1da-463a-b288-2cc46b324683)
+
+
+Click on a dictionary file like this one
+
+![image](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/cbf7f3ab-00e2-4ed4-9f20-4eb2b9c7dd22)
+
+Click on ![Screenshot 2023-10-09 132408](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/337f9f02-2f4f-4935-8d9b-29549cbaa6fd)
+
+
+Make a new folder and name it your singer name to keep things organized, open that folder and put the singer name in the bottom bar like this
+
+![Screenshot 2023-10-09 132633](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/4de34595-39e5-4865-9052-3d6619a2839e)
+
+
+When this window pops up, click on what language you want vocaloid to recognize your voicebank as.
+
+![Screenshot 2023-10-09 132658](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/8adc2555-f3ac-4cb4-b07e-e82be574a3a4)
+
+There’s only these three, but if you are creative enough, you can make any language you’d like, like Russian or Polish. You just need to edit the dictionary file you load in and its phonemes. 
+
