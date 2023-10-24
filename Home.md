@@ -2,6 +2,8 @@
 
 Here you’ll see how to use this program and how to make a HOMEBREW Vocaloid DB!
 
+This will be separated into different pages! Please beware of updates to this wiki page!
+
 ## Step one, make an utau voicebank!
 
 You can probably find a good place googling it, but if you just wanna make a port you can skip this since you already have one
@@ -70,4 +72,24 @@ it should look like this (the same image from articulation folder just ignore th
 
 ![image](https://github.com/bread-in-a-can/Canned-Bread-s-VOCALOIDDBTOOL-Swiss-Army-Knife/assets/124006393/75566e40-5129-4f28-a3e8-57491dbe91e3)
 
-I'll finish this later
+## Step five, configuring!
+
+time to rewrite this because I just deleted all of my progress lmfao
+
+From here on out there will be no images because I'm finishing this at work
+
+Open the devkit and hit file
+
+click on Automatic segmentation
+
+In the browser window, find the articulations folder you made and click OK
+
+The next window that pops up, find the devkit folder and click OK
+
+Now you will see the automatic segmenting window
+
+You might need to edit the segments, so click on a .trans file listed in the automatic segmenting window and click View/edit segmentation
+
+To properly segment, click the top GREY bar and drag the RED lines needed. 
+
+Lets take an example file (a_i.seg) for example
