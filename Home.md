@@ -4,7 +4,7 @@ Here you’ll see how to use this program and how to make a HOMEBREW Vocaloid DB
 
 This will be separated into different pages! Please beware of updates to this wiki page!
 
-SEE FAQ BRFORE YOU ASK ME ANYTHING (not made yet). If you have any further questions you can DM me on Reddit (u/JamburgerSandwitch) or on Discord (bread_in_a_can)
+SEE FAQ BRFORE YOU ASK ME ANYTHING (not made yet). If you have any further questions you can DM me on Reddit (u/jamburgersandwitch) or on Discord (bread_in_a_can)
 
 ## Step one, make an utau voicebank!
 
