@@ -93,3 +93,15 @@ You might need to edit the segments, so click on a .trans file listed in the aut
 To properly segment, click the top GREY bar and drag the RED lines needed. 
 
 Lets take an example file (a_i.seg) for example
+
+You need to move the first line (the one with [a] next to it) and move that to the beginning of the a phoneme. 
+
+Then, you’ll have to move the line with [i] next to it to the beginning of the i phoneme. 
+
+Think of this like highlighting the phoneme from the beginning. You can click the top GREY bar to highlight the space and timing each phoneme. 
+
+To save, just close that window. To apply the changes, click on segment articulations. 
+
+Most of the time the devkit segments these well, but when it doesn’t, you’ll have to press view articulation segmentation and do the same process you did for the .she editing. This looks different, but it works the same. 
+
+To save, close the editor window. To apply, press add articulations to DB
