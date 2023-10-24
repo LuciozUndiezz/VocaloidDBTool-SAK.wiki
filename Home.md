@@ -116,3 +116,10 @@ Find the dev kit folder, press OK
 
 now you see the automatic segmentation window again!!
 
+Now you’ll have to make the .seg files manually. 
+
+To do so, click on segment phonemes
+
+Now you can open the waveform editor again and edit the timing. This works a little differently. 
+
+It works similarly, but there’s an empty line after each line with a phoneme. This is the end of the phoneme. Move the line so the empty line is at the END of the phoneme. You can have the next phoneme line after this next to this one. 
