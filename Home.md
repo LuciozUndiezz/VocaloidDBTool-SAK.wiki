@@ -104,4 +104,15 @@ To save, just close that window. To apply the changes, click on segment articula
 
 Most of the time the devkit segments these well, but when it doesn’t, you’ll have to press view articulation segmentation and do the same process you did for the .she editing. This looks different, but it works the same. 
 
-To save, close the editor window. To apply, press add articulations to DB
+To save, close the editor window. To apply, press add articulations to DB. 
+
+Once you’re done with all of those, you can edit the stationary. 
+
+To do so, go back to file and automatic segmentation whatever its called
+
+Instead of finding your articulations folder, find your stationary folder. Press OK 
+
+Find the dev kit folder, press OK
+
+now you see the automatic segmentation window again!!
+
